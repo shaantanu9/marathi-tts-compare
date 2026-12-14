@@ -5,7 +5,7 @@ Updated: 2026-12-14
 Listen to every local Marathi voice we tested, side by side, with the time each took and how clearly a speech
 recogniser understood it. Use it to choose a voice, and add new models to it as they are tested.
 
-**Open:** `st-rea-mr/index.html` in a browser (clone, then `open st-rea-mr/index.html`).
+**Open:** https://shaantanu9.github.io/marathi-tts-compare/ (or clone and `open st-rea-mr/index.html`).
 
 ## Results (film st-rea-mr, 10 lines, MacBook CPU)
 
